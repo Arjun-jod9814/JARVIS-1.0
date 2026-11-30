@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. Voice Assistant",
+  "description": "Tactical voice-to-voice AI assistant inspired by Tony Stark's J.A.R.V.I.S., powered by the Google Gemini Live API with real-time audio streaming.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
